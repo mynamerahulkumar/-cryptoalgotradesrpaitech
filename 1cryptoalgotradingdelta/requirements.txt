@@ -1,0 +1,5 @@
+pandas
+numpy
+dotenv
+delta_rest_client
+requests
